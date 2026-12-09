@@ -84,15 +84,16 @@ _____________________________________________________
 |20060901-------|20061022-----|6---------------------|
 
 ## Fonctionnement
-Les données viennent de l'API de la confédération: data.geo.admin.ch
+Les données viennent de l'API de la confédération: data.geo.admin.ch . Elles sont stockée dans le dossier cache.
 
+Le score est calculé en faisant la taille de la liste donnée par l'utilisateur - le nombre de communes qui correspondent.
 
+Les periodes sont afficher au format yyyymmdd (20051111 -> 11 novembre 2005). Elles sont calculé en prenant comme l'interval entre deux dates "VALIDE_FROM". Ainsi chaque période correspond à un état des communes suisse.
 ## Tests effectués
 Les commandes testées (fichiers d'exemple, cas d'erreur) et leur résultat.
 
 ## Limites connues
-Ce que l'outil ne fait pas ou fait mal (p.ex. numéros réattribués,
-fichiers avec plusieurs colonnes de numéros, ...).
+Ce script 
 
 ## Source des données
 Office fédéral de la statistique (OFS), Limites administratives généralisées K4,
