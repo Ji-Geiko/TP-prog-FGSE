@@ -2,6 +2,8 @@
 
 Ceci est un outil qui trie donne la periode de validité d'un liste de commune suisse.
 
+https://github.com/Ji-Geiko/TP-prog-FGSE/
+
 ## Installation
 modules nécessaire:
 click
@@ -93,7 +95,8 @@ Les periodes sont afficher au format yyyymmdd (20051111 -> 11 novembre 2005). El
 Les commandes testées (fichiers d'exemple, cas d'erreur) et leur résultat.
 
 ## Limites connues
-Ce script 
+Ce script ne regroupe pas les moments ayants les mêmes score ensemble. -> work in progress
+Ce script ne peut pas prendre en entré un fichier qui n'est pas csv(ou format proche). Ce qui fait qu'on ne peut pas lui passer un JSON ou autre format different.
 
 ## Source des données
 Office fédéral de la statistique (OFS), Limites administratives généralisées K4,
