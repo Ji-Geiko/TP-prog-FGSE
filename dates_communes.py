@@ -196,11 +196,25 @@ def print_score(dt_from, dt_to, score):
     print(f"|{dt_from}-------|{dt_to}-----|{score}---------------------|")
 
 
+<<<<<<< HEAD
+=======
+def new_element(d):
+    return {
+        "moment": {
+            "dt_from": d["moment"]["dt_from"],
+            "dt_to": d["moment"]["dt_to"],
+        },
+        "score": d["score"],
+    }
+
+
+>>>>>>> develop
 def fusion_moments(score_for_moments):
     data = score_for_moments = sorted(
         score_for_moments, key=lambda d: d["moment"]["dt_from"]
     )
     fusioned_cmnes = []
+<<<<<<< HEAD
     element_to_add = {
         "moment": {
             "dt_from": data[0]["moment"]["dt_from"],
@@ -215,6 +229,16 @@ def fusion_moments(score_for_moments):
             print(fusioned_cmnes)
         element_to_add["score"] = d["score"]
         element_to_add["moment"]["dt_to"] = d["moment"]["dt_to"]
+=======
+    current = new_element(data[0])
+
+    for d in data:
+        if d["score"] != current["score"]:
+            fusioned_cmnes.append(current)
+            current = new_element(d)
+        else:
+            current["moment"]["dt_to"] = d["moment"]["dt_to"]
+>>>>>>> develop
 
     return fusioned_cmnes
 
@@ -239,11 +263,15 @@ def comparaison_communes(cmnes, cmnes_historic, moments, number):
 
     fusioned_cmnes = sorted(fusioned_cmnes, key=lambda d: d["score"])
     nb_to_display = min(number, len(fusioned_cmnes))
+<<<<<<< HEAD
+=======
+    # print(fusioned_cmnes)
+>>>>>>> develop
     for i in range(nb_to_display):
         print_score(
-            score_for_moments[i]["moment"]["dt_from"],
-            score_for_moments[i]["moment"]["dt_to"],
-            score_for_moments[i]["score"],
+            fusioned_cmnes[i]["moment"]["dt_from"],
+            fusioned_cmnes[i]["moment"]["dt_to"],
+            fusioned_cmnes[i]["score"],
         )
 
 
