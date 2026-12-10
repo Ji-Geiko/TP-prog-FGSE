@@ -92,7 +92,7 @@ Le score est calculé en faisant la taille de la liste donnée par l'utilisateur
 
 Les periodes sont afficher au format yyyymmdd (20051111 -> 11 novembre 2005). Elles sont calculé en prenant comme l'interval entre deux dates "VALIDE_FROM". Ainsi chaque période correspond à un état des communes suisse.
 ## Tests effectués
-Les commandes testées (fichiers d'exemple, cas d'erreur) et leur résultat.
+Voir commandes_testées.md
 
 ## Limites connues
 Ce script ne peut pas prendre en entré un fichier qui n'est pas csv(ou format proche). Ce qui fait qu'on ne peut pas lui passer un JSON ou autre format different.

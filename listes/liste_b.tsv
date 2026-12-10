@@ -1,0 +1,310 @@
+canton	BFS_NR	nom
+VD	5401	Aigle
+VD	5402	Bex
+VD	5403	Chessel
+VD	5404	Corbeyrier
+VD	5405	Gryon
+VD	5406	Lavey-Morcles
+VD	5407	Leysin
+VD	5408	Noville
+VD	5409	Ollon
+VD	5410	Ormont-Dessous
+VD	5411	Ormont-Dessus
+VD	5412	Rennaz
+VD	5413	Roche (VD)
+VD	5414	Villeneuve (VD)
+VD	5415	Yvorne
+VD	5421	Apples
+VD	5422	Aubonne
+VD	5423	Ballens
+VD	5424	Berolle
+VD	5425	Bière
+VD	5426	Bougy-Villars
+VD	5427	Féchy
+VD	5428	Gimel
+VD	5429	Longirod
+VD	5430	Marchissy
+VD	5431	Mollens (VD)
+VD	5432	Montherod
+VD	5434	Saint-George
+VD	5435	Saint-Livres
+VD	5436	Saint-Oyens
+VD	5437	Saubraz
+VD	5451	Avenches
+VD	5456	Cudrefin
+VD	5458	Faoug
+VD	5464	Vully-les-Lacs
+VD	5471	Bettens
+VD	5472	Bournens
+VD	5473	Boussens
+VD	5474	La Chaux (Cossonay)
+VD	5475	Chavannes-le-Veyron
+VD	5476	Chevilly
+VD	5477	Cossonay
+VD	5478	Cottens (VD)
+VD	5479	Cuarnens
+VD	5480	Daillens
+VD	5481	Dizy
+VD	5482	Eclépens
+VD	5483	Ferreyres
+VD	5484	Gollion
+VD	5485	Grancy
+VD	5486	L'Isle
+VD	5487	Lussery-Villars
+VD	5488	Mauraz
+VD	5489	Mex (VD)
+VD	5490	Moiry
+VD	5491	Mont-la-Ville
+VD	5492	Montricher
+VD	5493	Orny
+VD	5494	Pampigny
+VD	5495	Penthalaz
+VD	5496	Penthaz
+VD	5497	Pompaples
+VD	5498	La Sarraz
+VD	5499	Senarclens
+VD	5500	Sévery
+VD	5501	Sullens
+VD	5503	Vufflens-la-Ville
+VD	5511	Assens
+VD	5512	Bercher
+VD	5513	Bioley-Orjulaz
+VD	5514	Bottens
+VD	5515	Bretigny-sur-Morrens
+VD	5516	Cugy (VD)
+VD	5518	Echallens
+VD	5520	Essertines-sur-Yverdon
+VD	5521	Etagnières
+VD	5522	Fey
+VD	5523	Froideville
+VD	5527	Morrens (VD)
+VD	5529	Oulens-sous-Echallens
+VD	5530	Pailly
+VD	5531	Penthéréaz
+VD	5533	Poliez-Pittet
+VD	5534	Rueyres
+VD	5535	Saint-Barthélemy (VD)
+VD	5537	Villars-le-Terroir
+VD	5539	Vuarrens
+VD	5540	Montilliez
+VD	5541	Goumoëns
+VD	5551	Bonvillars
+VD	5552	Bullet
+VD	5553	Champagne
+VD	5554	Concise
+VD	5555	Corcelles-près-Concise
+VD	5556	Fiez
+VD	5557	Fontaines-sur-Grandson
+VD	5559	Giez
+VD	5560	Grandevent
+VD	5561	Grandson
+VD	5562	Mauborget
+VD	5563	Mutrux
+VD	5564	Novalles
+VD	5565	Onnens (VD)
+VD	5566	Provence
+VD	5568	Sainte-Croix
+VD	5571	Tévenon
+VD	5581	Belmont-sur-Lausanne
+VD	5582	Cheseaux-sur-Lausanne
+VD	5583	Crissier
+VD	5584	Epalinges
+VD	5585	Jouxtens-Mézery
+VD	5586	Lausanne
+VD	5587	Le Mont-sur-Lausanne
+VD	5588	Paudex
+VD	5589	Prilly
+VD	5590	Pully
+VD	5591	Renens (VD)
+VD	5592	Romanel-sur-Lausanne
+VD	5601	Chexbres
+VD	5604	Forel (Lavaux)
+VD	5606	Lutry
+VD	5607	Puidoux
+VD	5609	Rivaz
+VD	5610	Saint-Saphorin (Lavaux)
+VD	5611	Savigny
+VD	5613	Bourg-en-Lavaux
+VD	5621	Aclens
+VD	5622	Bremblens
+VD	5623	Buchillon
+VD	5624	Bussigny
+VD	5625	Bussy-Chardonney
+VD	5627	Chavannes-près-Renens
+VD	5628	Chigny
+VD	5629	Clarmont
+VD	5631	Denens
+VD	5632	Denges
+VD	5633	Echandens
+VD	5634	Echichens
+VD	5635	Ecublens (VD)
+VD	5636	Etoy
+VD	5637	Lavigny
+VD	5638	Lonay
+VD	5639	Lully (VD)
+VD	5640	Lussy-sur-Morges
+VD	5642	Morges
+VD	5643	Préverenges
+VD	5644	Reverolle
+VD	5645	Romanel-sur-Morges
+VD	5646	Saint-Prex
+VD	5648	Saint-Sulpice (VD)
+VD	5649	Tolochenaz
+VD	5650	Vaux-sur-Morges
+VD	5651	Villars-Sainte-Croix
+VD	5652	Villars-sous-Yens
+VD	5653	Vufflens-le-Château
+VD	5654	Vullierens
+VD	5655	Yens
+VD	5661	Boulens
+VD	5663	Bussy-sur-Moudon
+VD	5665	Chavannes-sur-Moudon
+VD	5669	Curtilles
+VD	5671	Dompierre (VD)
+VD	5673	Hermenches
+VD	5674	Lovatens
+VD	5675	Lucens
+VD	5678	Moudon
+VD	5680	Ogens
+VD	5683	Prévonloup
+VD	5684	Rossenges
+VD	5688	Syens
+VD	5690	Villars-le-Comte
+VD	5692	Vucherens
+VD	5693	Montanaire
+VD	5701	Arnex-sur-Nyon
+VD	5702	Arzier-Le Muids
+VD	5703	Bassins
+VD	5704	Begnins
+VD	5705	Bogis-Bossey
+VD	5706	Borex
+VD	5707	Chavannes-de-Bogis
+VD	5708	Chavannes-des-Bois
+VD	5709	Chéserex
+VD	5710	Coinsins
+VD	5711	Commugny
+VD	5712	Coppet
+VD	5713	Crans-près-Céligny
+VD	5714	Crassier
+VD	5715	Duillier
+VD	5716	Eysins
+VD	5717	Founex
+VD	5718	Genolier
+VD	5719	Gingins
+VD	5720	Givrins
+VD	5721	Gland
+VD	5722	Grens
+VD	5723	Mies
+VD	5724	Nyon
+VD	5725	Prangins
+VD	5726	La Rippe
+VD	5727	Saint-Cergue
+VD	5728	Signy-Avenex
+VD	5729	Tannay
+VD	5730	Trélex
+VD	5731	Le Vaud
+VD	5732	Vich
+VD	5741	L'Abergement
+VD	5742	Agiez
+VD	5743	Arnex-sur-Orbe
+VD	5744	Ballaigues
+VD	5745	Baulmes
+VD	5746	Bavois
+VD	5747	Bofflens
+VD	5748	Bretonnières
+VD	5749	Chavornay
+VD	5750	Les Clées
+VD	5752	Croy
+VD	5754	Juriens
+VD	5755	Lignerolle
+VD	5756	Montcherand
+VD	5757	Orbe
+VD	5758	La Praz
+VD	5759	Premier
+VD	5760	Rances
+VD	5761	Romainmôtier-Envy
+VD	5762	Sergey
+VD	5763	Valeyres-sous-Rances
+VD	5764	Vallorbe
+VD	5765	Vaulion
+VD	5766	Vuiteboeuf
+VD	5785	Corcelles-le-Jorat
+VD	5788	Essertes
+VD	5790	Maracon
+VD	5792	Montpreveyres
+VD	5798	Ropraz
+VD	5799	Servion
+VD	5803	Vulliens
+VD	5804	Jorat-Menthue
+VD	5805	Oron
+VD	5806	Jorat-Mézières
+VD	5812	Champtauroz
+VD	5813	Chevroux
+VD	5816	Corcelles-près-Payerne
+VD	5817	Grandcour
+VD	5819	Henniez
+VD	5821	Missy
+VD	5822	Payerne
+VD	5827	Trey
+VD	5828	Treytorrens (Payerne)
+VD	5830	Villarzel
+VD	5831	Valbroye
+VD	5841	Château-d'Oex
+VD	5842	Rossinière
+VD	5843	Rougemont
+VD	5851	Allaman
+VD	5852	Bursinel
+VD	5853	Bursins
+VD	5854	Burtigny
+VD	5855	Dully
+VD	5856	Essertines-sur-Rolle
+VD	5857	Gilly
+VD	5858	Luins
+VD	5859	Mont-sur-Rolle
+VD	5860	Perroy
+VD	5861	Rolle
+VD	5862	Tartegnin
+VD	5863	Vinzel
+VD	5871	L'Abbaye
+VD	5872	Le Chenit
+VD	5873	Le Lieu
+VD	5881	Blonay
+VD	5882	Chardonne
+VD	5883	Corseaux
+VD	5884	Corsier-sur-Vevey
+VD	5885	Jongny
+VD	5886	Montreux
+VD	5888	Saint-Légier-La Chiésaz
+VD	5889	La Tour-de-Peilz
+VD	5890	Vevey
+VD	5891	Veytaux
+VD	5902	Belmont-sur-Yverdon
+VD	5903	Bioley-Magnoux
+VD	5904	Chamblon
+VD	5905	Champvent
+VD	5907	Chavannes-le-Chêne
+VD	5908	Chêne-Pâquier
+VD	5909	Cheseaux-Noréaz
+VD	5910	Cronay
+VD	5911	Cuarny
+VD	5912	Démoret
+VD	5913	Donneloye
+VD	5914	Ependes (VD)
+VD	5919	Mathod
+VD	5921	Molondin
+VD	5922	Montagny-près-Yverdon
+VD	5923	Oppens
+VD	5924	Orges
+VD	5925	Orzens
+VD	5926	Pomy
+VD	5928	Rovray
+VD	5929	Suchy
+VD	5930	Suscévaz
+VD	5931	Treycovagnes
+VD	5932	Ursins
+VD	5933	Valeyres-sous-Montagny
+VD	5934	Valeyres-sous-Ursins
+VD	5935	Villars-Epeney
+VD	5937	Vugelles-La Mothe
+VD	5938	Yverdon-les-Bains
+VD	5939	Yvonand

@@ -15,23 +15,22 @@ def get_historic_data():
     """
 
     url = "https://data.geo.admin.ch/api/stac/v1/collections/ch.bfs.historisierte-administrative_grenzen_k4/items/historisierte-administrative_grenzen_k4"
+    try:
+        if not os.path.exists(FICHIER_TABLE):
+            with urllib.request.urlopen(url) as reponse:
+                collection = json.load(reponse)
 
-    with urllib.request.urlopen(url) as reponse:
-        collection = json.load(reponse)
+                data_url = collection["assets"][
+                    "historisierte-administrative_grenzen_k4_2056.geojson"
+                ]["href"]
 
-        data_url = collection["assets"][
-            "historisierte-administrative_grenzen_k4_2056.geojson"
-        ]["href"]
-
-    if not os.path.exists(FICHIER_TABLE):
-        os.makedirs(DOSSIER_CACHE, exist_ok=True)
-        try:
+            os.makedirs(DOSSIER_CACHE, exist_ok=True)
             urllib.request.urlretrieve(data_url, FICHIER_TABLE)
             print("data retrieved from", data_url)
-        except urllib.error.URLError:
-            raise SystemExit(
-                "Erreur réseau. Votre chat a-t-il mangez votre cable ethernet ? 𑄝੭"
-            )
+    except urllib.error.URLError:
+        raise SystemExit(
+            "Erreur réseau. Votre chat a-t-il mangez votre cable ethernet ? 𑄝੭"
+        )
 
 
 def read_cmnes_historic():
